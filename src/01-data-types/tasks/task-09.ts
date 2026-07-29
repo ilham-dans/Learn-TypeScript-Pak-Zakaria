@@ -14,3 +14,33 @@
  * 2. Store the participant data in a single collection.
  * 3. Display the participant data using console.log.
  */
+
+interface studentInformation {
+  StudentID: string | number;
+  Name: string;
+  age: number;
+  StatusPaid: string;
+}
+
+const product: studentInformation[] = [
+  {
+    StudentID: "ST001",
+    Name: "Ahmad Fauzi",
+    age: 16,
+    StatusPaid: "Yes",
+  },
+  {
+    StudentID: "T002",
+    Name: "Siti Nurhaliza",
+    age: 17,
+    StatusPaid: "No",
+  },
+  {
+    StudentID: "ST003",
+    Name: "Budi Santoso",
+    age: 16,
+    StatusPaid: "Yes",
+  },
+];
+
+console.log(product[0]);

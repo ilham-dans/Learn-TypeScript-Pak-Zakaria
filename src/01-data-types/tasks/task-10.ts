@@ -16,3 +16,44 @@
  * 2. Store the product data in a single collection.
  * 3. Display the product data using console.log.
  */
+
+interface detailProduct {
+  ProductCode: string | number;
+  Name: string;
+  price: number;
+  Quantity: Number;
+  StatusShipping: string;
+}
+
+const products: detailProduct[] = [
+  {
+    ProductCode: "KB001",
+    Name: "Mechanical Keyboard",
+    price: 850000,
+    Quantity: 1,
+    StatusShipping: "Yes",
+  },
+  {
+    ProductCode: "MS002",
+    Name: "Wireless Mouse",
+    price: 275000,
+    Quantity: 2,
+    StatusShipping: "Yes",
+  },
+  {
+    ProductCode: "HD003",
+    Name: "External SSD 1TB",
+    price: 1650000,
+    Quantity: 1,
+    StatusShipping: "No",
+  },
+  {
+    ProductCode: "HP004",
+    Name: "Gaming Headset",
+    price: 720000,
+    Quantity: 1,
+    StatusShipping: "Yes",
+  },
+];
+
+console.log(products);

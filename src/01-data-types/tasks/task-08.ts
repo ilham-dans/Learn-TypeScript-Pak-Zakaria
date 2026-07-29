@@ -21,3 +21,45 @@
  * 2. Store the temperature data in a single collection.
  * 3. Display the temperature data using console.log.
  */
+
+interface Temperature {
+ temperature : number;
+ time : string;
+}
+
+const jam8:Temperature = {
+temperature : 24.5,
+time : "08:00"
+}
+
+const jam9:Temperature = {
+temperature : 25.1,
+time : "09:00"
+}
+
+const jam10:Temperature = {
+temperature : 26.8 ,
+time : "10:00"
+}
+const jam11:Temperature = {
+temperature : 28.4,
+time : "11:00"
+}
+const jam12:Temperature = {
+temperature : 30.2 ,
+time : "12:00"
+}
+const jam13:Temperature = {
+temperature : 31.1,
+time : "13:00"
+}
+
+const jam14:Temperature = {
+temperature : 30.7,
+time : "14:00"
+}
+
+const jam15:Temperature = {
+temperature : 29.3,
+time : "15:00"
+}

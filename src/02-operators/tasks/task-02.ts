@@ -14,3 +14,23 @@
  * Task: Store and display the result in a variable named "isEligible"
 
  */
+
+interface isEligible{
+    finalScore : number;
+    attendance : number;
+    tuitonPaid : boolean;
+}
+
+const rama : isEligible={
+    finalScore : 82,
+    attendance : 94,
+    tuitonPaid : true,
+}
+
+if (rama.finalScore <= 75 && rama.attendance <= 90 && rama.tuitonPaid === true){
+console.log("can participate")
+}else{console.log("cant participate")}
+
+
+
+

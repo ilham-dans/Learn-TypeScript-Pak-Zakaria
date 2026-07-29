@@ -14,3 +14,33 @@
  *  - Final payment
  * 2. Display the calculation results.
  */
+
+import { log } from "node:console";
+
+interface Product {
+  name: string;
+  price: number;
+  quantity: number;
+  
+}
+
+let discount : number;
+const disc={
+    discount : 10.000};
+
+const product: Product[] = [
+  { name: "fried rice", price: 18.0, quantity: 3 },
+  { name: "Mineral Water", price: 5.0 , quantity:2},
+];
+
+let grandtotal = 0;
+
+for(const Product of product){
+  const priceTotal = Product.price * Product.quantity;
+
+grandtotal =+ priceTotal;
+}
+
+grandtotal - disc.discount;
+
+console.log(grandtotal);

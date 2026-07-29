@@ -22,3 +22,41 @@
  *  - Calculate the final payment.
 
  */
+
+interface Customers {
+  role: string;
+  name: string;
+  product: Product[];
+}
+
+interface Product {
+  productName: string;
+  price: number;
+  quantity: number;
+}
+
+const discount = 10;
+
+const sakti: Customers = {
+  role: "Premium",
+  name: "Sakti",
+  product: [
+    {
+      productName: "Mechanical Keyboard",
+      price: 850000,
+      quantity: 1,
+    },
+    {
+      productName: "Wireless Mouse",
+      price: 275000,
+      quantity: 2,
+    },
+    {
+      productName: "Mouse Pad",
+      price: 120000,
+      quantity: 1,
+    },
+  ],
+};
+
+

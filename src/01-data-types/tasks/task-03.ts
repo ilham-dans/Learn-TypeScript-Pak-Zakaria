@@ -9,3 +9,31 @@
  * 
  * display the student data using console.log.
  */
+
+interface Student{
+    fullName : String;
+    ID : string | number;
+    age : number;
+    status : string;
+}
+
+const Sakti : Student = {
+    fullName : "Sakti Mahayana",
+    ID : "SKT-101",
+    age : 17,
+    status : "active",
+}
+
+const Rafi : Student = {
+    fullName : "Gavrilla Rafif",
+    ID : "GRV-708",
+    age : 17,
+    status : "active",
+}
+
+const AriefWismoyono : Student = {
+    fullName : "Arief Wismoyono",
+    ID : "ARF-777",
+    age : 36,
+    status : "in active",
+}

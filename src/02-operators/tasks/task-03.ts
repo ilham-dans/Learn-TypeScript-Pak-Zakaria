@@ -17,3 +17,26 @@
  * - Bonus
  * - Final salary
  */
+
+interface employeesalaryInformation{
+    employeeName : string;
+    basicSalary : number;
+    overtimeHours : number;
+    overtimeRate : number;
+}
+
+const Bonus = 300000;
+
+
+const rama : employeesalaryInformation={
+    employeeName : "rama",
+    basicSalary : 5000000,
+    overtimeHours : 12,
+    overtimeRate : 50000,
+}
+
+const overtimePay = rama.overtimeHours * rama.overtimeRate;
+const bonus = rama.overtimeHours >=10 ? Bonus : 0;
+
+const finalSalary = rama.basicSalary + overtimePay + bonus;
+console.log(finalSalary);
