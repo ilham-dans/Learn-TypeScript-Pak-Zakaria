@@ -33,3 +33,34 @@
  * - Calculate the remaining scholarship budget.
  * - Display whether the student is accepted.
  */
+
+interface information{
+    studentName : string;
+    FamilyIncome  : number;
+    CompetitionCount     : number;
+    DisciplinaryRecords : boolean;
+    documensCOmplete : boolean;
+}
+
+const rama:information={
+    studentName : "rama",
+    FamilyIncome : 4000000,
+    CompetitionCount : 4,
+    DisciplinaryRecords : false,
+    documensCOmplete : true,
+}
+if(rama.FamilyIncome <5000000 && rama.CompetitionCount >= 3 && rama.DisciplinaryRecords === false && rama.documensCOmplete === true ){
+console.log("ur got schoolarship")
+}else {
+console.log("u didnt got schoolarship")
+}
+
+
+ /* * A university is selecting students for a full scholarship.
+ * A student will receive the scholarship only if all of the following requirements are satisfied:
+ * - GPA is at least 3.75
+ * - Family monthly income is less than Rp5,000,000
+ * - The student has participated in at least 3 competitions
+ * - The student has no disciplinary violations
+ * - The student has completed all administrative documents.
+ * */

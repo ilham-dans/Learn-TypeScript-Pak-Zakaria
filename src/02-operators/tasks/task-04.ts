@@ -59,4 +59,15 @@ const sakti: Customers = {
   ],
 };
 
+let subtotal = 0;
+for (const item of sakti.product) {
+  subtotal += item.price * item.quantity;
+}
 
+//console.log(subtotal);
+
+const discSub = subtotal >= 100000 ? (subtotal * discount) / 100 : 0;
+
+const finalPayment = subtotal - discSub;
+
+console.log("Total Cost is:",finalPayment);
