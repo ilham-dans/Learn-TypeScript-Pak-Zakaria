@@ -34,3 +34,56 @@
  * - Free shipping eligibility
 
  */
+
+const products = [
+  { productName: "Mechanical Keyboard", price: 850000, quantity: 1 },
+  { productName: "Wireless Mouse", price: 275000, quantity: 2 },
+  { productName: "Monitor Stand", price: 420000, quantity: 1 }
+];
+
+const voucherValue = 100000;
+const premiumMember = true;
+const rewardPointRate = 50000;
+const vatRate = 0.11;
+
+let productSubtotal = 0;
+
+for (const product of products) {
+  productSubtotal += product.price * product.quantity;
+}
+
+// Membership discount
+let membershipDiscount = 0;
+
+if (premiumMember === true) {
+  membershipDiscount = productSubtotal * 0.10;
+}
+
+// Voucher deduction
+const voucherDeduction = voucherValue;
+
+// Payment before tax
+const paymentBeforeTax =
+  productSubtotal - membershipDiscount - voucherDeduction;
+
+// VAT
+const vat = paymentBeforeTax * vatRate;
+
+// Final payment
+const finalPayment = paymentBeforeTax + vat;
+
+// Reward points
+const rewardPoints = Math.floor(paymentBeforeTax / rewardPointRate);
+
+// Free shipping
+const freeShipping =
+  premiumMember === true || paymentBeforeTax > 1500000;
+
+console.log(`Product Subtotal: Rp${productSubtotal}`);
+console.log(`Membership Discount: Rp${membershipDiscount}`);
+console.log(`Voucher Deduction: Rp${voucherDeduction}`);
+console.log(`Payment Before Tax: Rp${paymentBeforeTax}`);
+console.log(`VAT: Rp${vat}`);
+console.log(`Final Payment: Rp${finalPayment}`);
+console.log(`Reward Points: ${rewardPoints}`);
+console.log(`Free Shipping: ${freeShipping}`);

@@ -20,3 +20,21 @@
  * will be display "Congratulations! You are eligible to graduate.", 
  * otherwise display "You are not eligible to graduate."
  */
+
+interface information{
+    StudentName : string;
+    finalScore : number;
+    attendance : number;
+    tuitionPaid : boolean;
+}
+
+const sakti:information={
+    StudentName : "Alya Putri",
+    finalScore : 82,
+    attendance : 94,
+    tuitionPaid : true,
+}
+
+if (sakti.finalScore >= 75 && sakti.attendance >= 90 && sakti.tuitionPaid == true ){
+    console.log("u can participate in graduation")
+}else {console.log("DO THE REQUIREMENT FIRST!!")};

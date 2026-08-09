@@ -22,3 +22,32 @@
  * 2. Implement the logic using nested if statements.
  * 3. Display the reservation result.
  */
+
+interface information {
+    customerName: string;
+    PremiumMember: boolean;
+    roomAvailable : boolean;
+    upgradeRoom: boolean;
+}
+
+const b: information = {
+    customerName: "Nadia Putri",
+    PremiumMember: true,
+    roomAvailable: false,
+    upgradeRoom : true,
+}
+
+if(b.roomAvailable){
+    if(b.PremiumMember){
+        console.log("you got free receive room upgrade")
+    } else{
+        console.log("you could reserved a room")
+    }
+} else{
+    if(b.PremiumMember){
+        console.log("You are priority  in the waiting list")
+    }
+    else{
+        console.log("the room is full reserved, sorry")
+    }
+}

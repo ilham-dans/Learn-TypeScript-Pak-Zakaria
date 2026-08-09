@@ -25,3 +25,36 @@ const submissions = [
     { student: "Gita", submitted: true, score: 90 },
     { student: "Hana", submitted: true, score: 73 }
 ];
+
+
+let submittedCount = 0;
+let notSubmittedCount = 0;
+let passedCount = 0;
+let reviseCount = 0;
+let totalScore = 0;
+
+for (const submission of submissions) {
+  totalScore += submission.score;
+
+  if (submission.submitted === true) {
+    submittedCount++;
+
+    if (submission.score >= 75) {
+      passedCount++;
+    } else {
+      reviseCount++;
+      console.log(`Must revise: ${submission.student}`);
+    }
+  } else {
+    notSubmittedCount++;
+    console.log(`Did not submit: ${submission.student}`);
+  }
+}
+
+const averageScore = totalScore / submissions.length;
+
+console.log(`Submitted: ${submittedCount}`);
+console.log(`Did not submit: ${notSubmittedCount}`);
+console.log(`Passed: ${passedCount}`);
+console.log(`Must revise: ${reviseCount}`);
+console.log(`Class average: ${averageScore.toFixed(2)}`);

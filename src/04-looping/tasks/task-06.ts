@@ -18,3 +18,28 @@ const stocks = [
     9, 0, 55, 13, 2,
     30, 8, 41, 0, 16
 ];
+
+let outOfStock = 0;
+let lowStock = 0;
+let safeStock = 0;
+let totalInventory = 0;
+
+for (const stock of stocks) {
+  totalInventory += stock;
+
+  if (stock === 0) {
+    outOfStock++;
+  } else if (stock < 10) {
+    lowStock++;
+  } else {
+    safeStock++;
+  }
+}
+
+const averageStock = totalInventory / stocks.length;
+
+console.log(`Out of Stock: ${outOfStock}`);
+console.log(`Low Stock: ${lowStock}`);
+console.log(`Safe Stock: ${safeStock}`);
+console.log(`Total Inventory: ${totalInventory}`);
+console.log(`Average Stock: ${averageStock}`);

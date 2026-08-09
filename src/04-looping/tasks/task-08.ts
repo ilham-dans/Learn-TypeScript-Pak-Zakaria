@@ -21,3 +21,26 @@ const orders = [
   { id: "ORD005", paid: false, stockAvailable: false },
   { id: "ORD006", paid: true, stockAvailable: true }
 ];
+
+let readyToShip = 0;
+let unpaidOrders = 0;
+let waitingForStock = 0;
+
+for (const order of orders) {
+  if (order.paid === true && order.stockAvailable === true) {
+    readyToShip++;
+    console.log(`Ready to ship: ${order.id}`);
+  }
+
+  if (order.paid === false) {
+    unpaidOrders++;
+  }
+
+  if (order.stockAvailable === false) {
+    waitingForStock++;
+  }
+}
+
+console.log(`Ready to ship: ${readyToShip}`);
+console.log(`Unpaid orders: ${unpaidOrders}`);
+console.log(`Waiting for stock: ${waitingForStock}`);
