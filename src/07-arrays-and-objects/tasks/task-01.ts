@@ -21,6 +21,9 @@ const products: Product[] = [
 
 // TODO: Return total price of all products (use reduce)
 function getTotalPrice(items: Product[]): number {
+  
+
+
   return 0; // replace with your code
 }
 

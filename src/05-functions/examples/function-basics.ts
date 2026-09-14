@@ -5,13 +5,15 @@
  */
 
 // Function declaration
-function greet(name: string): string {
-  return `Hello, ${name}!`;
+function greet(name: string, age: number): string {
+  return `Hello, ${name}! i am ${age} years old`;
 }
 
 // Function expression
-const multiply = function (a: number, b: number): number {
-  return a * b;
+const multiply = function (a: number, b: number): number { //mulitply itu adalah nama function, a: number itu adalah parameter (nilai yang ingin di olah) dan :number setelah kurung adalah type apa yang akan di keluarkan setelah di olah, return itu untuk mengembalikan nilai ke pemanggil
+  const result = a * b;
+  return result;
+  const addResult = a+ b
 };
 
 // Arrow function
@@ -33,12 +35,16 @@ function sumAll(...numbers: number[]): number {
 }
 
 // Function as a parameter (callback)
-function applyOperation(a: number, b: number, op: (x: number, y: number) => number): number {
+function applyOperation(
+  a: number,
+  b: number,
+  op: (x: number, y: number) => number,
+): number {
   return op(a, b);
 }
 
 console.log("=== Functions ===");
-console.log(greet("Alice"));
+console.log(greet("Alice", 90));
 console.log("multiply(4, 5):", multiply(4, 5));
 console.log("divide(10, 2):", divide(10, 2));
 console.log(createUser("Bob"));
@@ -46,4 +52,7 @@ console.log(createUser("Carol", "teacher"));
 console.log(buildMessage("TypeScript"));
 console.log(buildMessage("TypeScript", "Lesson 5"));
 console.log("sumAll(1, 2, 3, 4):", sumAll(1, 2, 3, 4));
-console.log("applyOperation(10, 3, (a, b) => a - b):", applyOperation(10, 3, (a, b) => a - b));
+console.log(
+  "applyOperation(10, 3, (a, b) => a - b):",
+  applyOperation(10, 3, (a, b) => a - b),
+);
